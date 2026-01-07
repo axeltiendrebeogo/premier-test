@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenu au Pays du Dr yanogo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Times New Roman', serif;
+            background: green;
+
+        }
+
+        header {
+            background: linear-gradient(to bottom, yellow 0%, yellow 100%);
+            padding: 0px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 3px solid yellow;
+        }
+
+        .flag {
+            width: 120px;
+            height: 80px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .flag-red {
+            background: #c00;
+            height: 50%;
+            width: 100%;
+            position: relative;
+        }
+
+        .flag-green {
+            background: #e9f1e9;
+            height: 50%;
+            width: 100%;
+        }
+
+        .star {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: yellow;
+            font-size: 24px;
+        }
+
+        h1 {
+            flex: 1;
+            text-align: center;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: #0066cc;
+            text-decoration: underline;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .container {
+            display: flex;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        .main-content {
+            flex: 3;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+        }
+
+        .sidebar {
+            flex: 1;
+            background: rgba(100, 100, 100, 0.6);
+            padding: 20px;
+            color: white;
+        }
+
+        .sidebar img {
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #d5ddd5;
+            font-size: 28px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #666;
+            padding-bottom: 10px;
+        }
+
+        .sidebar h3 {
+            color: white;
+            font-size: 20px;
+            margin: 20px 0 10px 0;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding-left: 20px;
+        }
+
+        .sidebar li {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+
+        .sidebar li::before {
+            content: "• ";
+            color: white;
+        }
+
+        p {
+            line-height: 1.8;
+            margin-bottom: 15px;
+            color: #1a1a1a;
+            text-align: justify;
+        }
+
+        table {
+            margin: 20px 0;
+            border-collapse: collapse;
+        }
+
+        table td {
+            border: 2px solid grey;
+            padding: 8px 15px;
+            background: rgba(200, 200, 0, 0.3);
+        }
+
+        table td:first-child {
+            font-weight: bold;
+            background: rgba(150, 200, 100, 0.4);
+        }
+
+        footer {
+            background: yellow;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            border-top: 3px solid yellow;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="flag">
+        <img src="drapeau.jpg" alt="drapeau">
+        </div>
+        <h1>Bienvenu au Pays du Dr yanogo</h1>
+        <nav>
+            <a href="#">Accueil</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="main-content">
+            <h2>Ouagadougou</h2>
+            <p>
+                Ouagadougou, appelée communément Ouaga, est la capitale et plus grande ville du Burkina Faso, avec une population de 1,62 million d'habitants en 2012. C'est le centre culturel, économique et administratif du pays. Les habitants de Ouagadougou sont les Ouagalais. L'origine est à « Woegrtenga », « à Wogodogo », et signifie « là où on reçoit des honneurs, du respect ».
+            </p>
+
+            <h2>Histoire</h2>
+            <p>
+                À l'origine, la ville s'appelait Kombemtinga, la « terre des princes ». Les versions expliquant ce changement d'appellation sont nombreuses et parfois opposées. De façon plus certaine, on peut affirmer que la ville se dénomme « Wogodogo », pour honorer une portion de la dynastie de Larlé Naba, détenteur des secrets du Royaume Mossi, les fondateurs, subissant des assauts répétés d'un peuple voisin, durent demander la protection de l'Empereur mossi Zougrana, alors établi à l'endroit que Zougrana baptisa « Wogodogo ». Les Nyonyosés se soumirent, et la localité fut alors baptisée « Wogodo » « à Venez m'honorer ». C'est cette appellation qui aurait évolué pour donner Wogodogo, puis Ouagadougou dans sa version occidentalisée. La ville devint capitale de l'Empire mossi en 1441 sous le règne de Naba Niandéfo. Mais ce n'est qu'en 1681 qu'elle deviendra résidence permanente des empereurs (mogho-naba), avec Naba Sanem. Dès quartiers se créent alors rapidement autour du palais impérial. Ils ont comme chefs à ce jour leur nom. Ouidi, quartier de chef Dapoema, quartier des capitv alléchés-Pasgingo, ou les empereurs meritorieuslv autorisés vous receuilla la soumission des dignitaries de l'Empire, etc.
+            </p>
+
+            <h2>Géographie</h2>
+            <table>
+                <tr>
+                    <td>Balé</td>
+                    <td>MPP 1</td>
+                </tr>
+                <tr>
+                    <td>chinois</td>
+                    <td>CDI- 1</td>
+                </tr>
+                <tr>
+                    <td>chinois</td>
+                    <td>panagara</td>
+                </tr>
+                <tr>
+                    <td>français</td>
+                    <td>japonais</td>
+                </tr>
+                <tr>
+                    <td>indiens</td>
+                    <td>canadiens</td>
+                </tr>
+                <tr>
+                    <td>Usa</td>
+                    <td>Roumanie</td>
+                </tr>
+            </table>
+            <p>
+                La ville est située à peu près au centre du pays, dans la province du Kadiogo. À environ 300 km au sud se trouve Côte du Kadiogo. À environ 200 km au sud, se trouvent les pays frontaliers avec notamment les villages et les portes du désert, situées tout près du Niger et du Mali. À environ 200 km au sud, se trouvent le pays voisin le Togo. Une bonne route de direction du sud-ouest vers Bobo-Dioulasso. Enfin, une bonne route de 350 km relie vers l'est Ouagadougou à Fada N'Gouma et à Niamey, capitale du Niger et du Togo sont alors très proches. La partie sud du pays est caractérisée par des zones semi-montagneuses et forestières.
+            </p>
+        </div>
+
+        <div class="sidebar">
+            <img src="monument.jpg" alt="Ouagadougou">
+            
+            <h3>Administration</h3>
+            <ul>
+                <li>Pays: Burkina Faso</li>
+                <li>Région: Centre</li>
+                <li>Province: Kadiogo</li>
+                <li>Département: Ouagadougou</li>
+            </ul>
+
+            <h3>Démographie</h3>
+            <ul>
+                <li>Gentilé: Ouagalais, Ouagavillois</li>
+                <li>Population: 2.532.211 hab. (2015)</li>
+                <li>Densité: 903 hab./km2</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        Copyright © 2019 Hermann YANOGO - Tous droits réservés
+    </footer>
+</body>
+</html>
